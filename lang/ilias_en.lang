@@ -1,0 +1,46 @@
+cmd_insert#:#Insert Plandalf Checkout or Deadline timer
+host#:#Plandalf host
+host_help#:#Enter a subdomain such as shop.plandalf.dev. Deadline timers need your shop's own host.
+default_mode#:#Default mode
+mode_help#:#For Test, add your site's address in Plandalf under Settings > Advanced > Test domains and connect a Stripe test account. Without both the checkout is live even when you choose Test.
+everywhere#:#Load on every page
+yes#:#Yes
+no#:#No
+kind#:#Element type
+checkout#:#Plandalf Buy button (open a Checkout)
+embed#:#Plandalf inline Checkout (pay on this page)
+timer_type#:#Plandalf Deadline timer (show time remaining)
+link#:#Checkout link
+link_help#:#Paste a Checkout link or enter its slug. Leave blank for a Deadline timer.
+timer#:#Timer slug
+timer_help#:#Required for a Deadline timer and optional on a Buy button. Use your shop's own host.
+label#:#Button text
+frame#:#Opens as
+show#:#Shows as
+size#:#Checkout size
+align#:#Alignment
+class#:#CSS class
+mode#:#Mode
+default#:#Site default
+buy#:#Buy now
+invalid_host#:#Invalid Plandalf host. Enter a subdomain such as shop.plandalf.dev without a scheme or path.
+invalid_link#:#Missing or invalid Checkout link. Paste the Checkout URL or enter its slug.
+invalid_timer#:#Invalid Timer slug. Enter letters, numbers, underscores or hyphens.
+failed#:#ILIAS could not save this page element. Check the page and try again.
+saved#:#Plandalf settings saved.
+enrolment#:#Buying does not enrol a learner.
+live#:#Live
+test#:#Test
+modal#:#Centred box
+slideout#:#Panel from the side
+bottom#:#Sheet from the bottom
+fullscreen#:#Full screen
+inline#:#In the page
+bar#:#Floating bar
+banner#:#Strip at the top of the page
+left#:#Left
+center#:#Centre
+right#:#Right
+standard#:#Standard
+compact#:#Compact
+wide#:#Wide
